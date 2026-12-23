@@ -45,5 +45,5 @@ El alumnado llega a un estudio de televisión para competir en el "Grand Prix". 
 
 ## Relacionados
 
-- Versión en Unity 6: rama `Empren/Tema-11` de `Epic-Repository` (privado).
+- Versión en Unity 6: rama [`Empren/Tema-11`](https://github.com/Epic-Wonder-Lab/Epic-Repository/tree/Empren/Tema-11) de [Epic-Repository](https://github.com/Epic-Wonder-Lab/Epic-Repository) (privado).
 - Anterior: [Epic-Tema10](https://github.com/Epic-Wonder-Lab/Epic-Tema10). Siguiente: [Epic-Tema12](https://github.com/Epic-Wonder-Lab/Epic-Tema12).
